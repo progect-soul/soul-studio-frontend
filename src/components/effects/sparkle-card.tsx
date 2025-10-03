@@ -1,0 +1,1 @@
+export { SparkleCard } from "@/components/ui/sparkle-card";

@@ -1,0 +1,6 @@
+.scrollableTabsContent {
+  max-height: calc(100vh - 200px);
+}
+.virtualizerSpacer {
+  grid-column: 1 / -1;
+}

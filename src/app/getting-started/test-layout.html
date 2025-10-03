@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soul Studio Layout Test</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #0a0a0a;
+            color: white;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+        
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .content-area {
+            flex: 1;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+        
+        .bottom-section {
+            width: 100%;
+            padding: 1rem;
+        }
+        
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #2a2a2a;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+        
+        .test-box {
+            background: #333;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="content-area">
+                <div class="test-box">
+                    <h2>Layout Test - No Layers</h2>
+                    <p>This should be a clean, single-layer layout</p>
+                </div>
+            </div>
+            <div class="bottom-section">
+                <div class="card">
+                    <h3>Bottom Card</h3>
+                    <p>This should be at the bottom without overlapping</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

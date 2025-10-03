@@ -1,0 +1,8 @@
+.sparkleContainer {
+  /* Container styles if needed */
+}
+
+.sparkle {
+  position: absolute;
+  border-radius: 9999px;
+}
